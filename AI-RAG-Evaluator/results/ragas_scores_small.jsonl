@@ -1,0 +1,1 @@
+{"id": "Q01", "type": "factual-wellknown", "judge": "wnofibsjlomanbprgbdp", "faithfulness": 1.0, "context_recall": 1.0, "llm_context_precision_with_reference": 0.8041666666465626, "factual_correctness(mode=f1)": 0.67}

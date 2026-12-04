@@ -1,0 +1,7 @@
+ragas
+langchain-openai
+openai
+python-dotenv
+pandas
+openpyxl
+requests
